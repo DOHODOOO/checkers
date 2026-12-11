@@ -34,3 +34,6 @@
 
 7. Новогодний режим, при котором начинает идти снег, рядом с полем появляются новогодние смайлики и на шашках появляются новогодние шапочки)
 
+## Сылка на презентацию
+
+https://docs.google.com/presentation/d/1hfrrZ9wliLEKHNcbe5lbEI0PD6HX0ycqj3EOcRSB7WA/edit?slide=id.p1#slide=id.p1
